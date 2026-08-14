@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Self Catering Cottages Near Muirfield &amp; North Berwick | West Fenton Court</title>
-<meta name="description" content="Three self-catering cottages in a converted Victorian stable at West Fenton, five minutes from Muirfield. Family run since 2003, rated 9.8/10.">
+<meta name="description" content="Three self-catering cottages in a converted Victorian stable at West Fenton, walking distance of Muirfield. Family run since 2003, rated 9.8/10.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +20,7 @@
   --fairway:#4B5D46;
   --fairway-deep:#374530;
   --straw:#C9A66B;
+  --straw-light:#E0C495;
   --heather:#9C8CA5;
   --edge:rgba(34,32,29,.14);
   --edge-soft:rgba(34,32,29,.08);
@@ -34,6 +35,7 @@
 
 *{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
+section[id]{scroll-margin-top:96px;}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
 body{
   margin:0;
@@ -69,8 +71,8 @@ button{font:inherit;}
   gap:9px;
 }
 .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--fairway);}
-.eyebrow--light{color:var(--straw);}
-.eyebrow--light::before{background:var(--straw);}
+.eyebrow--light{color:var(--straw-light);}
+.eyebrow--light::before{background:var(--straw-light);}
 
 h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-height:1.1;margin:0;color:var(--ink);}
 
@@ -124,12 +126,14 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
 .nav a{font-size:14.5px;font-weight:500;text-decoration:none;color:var(--ink-soft);}
 .nav a:hover{color:var(--fairway-deep);}
 .header-actions{display:flex;align-items:center;gap:12px;}
-.tel-link{display:none;font-family:var(--mono);font-size:13.5px;font-weight:600;color:var(--ink);text-decoration:none;}
+.tel-link{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:13.5px;font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--edge);border-radius:8px;width:40px;height:40px;justify-content:center;}
+.tel-text{display:none;}
 .nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--edge);border-radius:8px;background:none;cursor:pointer;}
 .nav-toggle svg{width:18px;height:18px;}
 @media(min-width:860px){
   .nav{display:flex;}
-  .tel-link{display:inline;}
+  .tel-link{width:auto;height:auto;border:none;padding:0;}
+  .tel-text{display:inline;}
   .nav-toggle{display:none;}
 }
 .mobile-menu{display:none;flex-direction:column;gap:2px;padding:10px var(--gutter) 18px;border-bottom:1px solid var(--edge);background:var(--paper);}
@@ -181,7 +185,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
 .cottage-grid{display:grid;gap:26px;}
 @media(min-width:700px){.cottage-grid{grid-template-columns:repeat(3,1fr);}}
 .cottage-card{background:var(--paper);border:1px solid var(--edge);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;}
-.cottage-card .ph{min-height:190px;}
+.cottage-card .ph{min-height:190px;border-radius:50% 50% 4px 4px / 34% 34% 4px 4px;}
 .cottage-body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1;}
 .cottage-name{font-size:21px;}
 .cottage-spec{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--fairway-deep);}
@@ -195,7 +199,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
 .rating-block{display:flex;align-items:baseline;gap:14px;}
 .rating-num{font-family:var(--display);font-size:clamp(64px,10vw,92px);font-weight:600;line-height:1;color:var(--straw);}
 .rating-den{font-family:var(--mono);font-size:15px;color:rgba(244,240,231,.7);}
-.rating-src{font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:rgba(244,240,231,.55);margin-top:10px;}
+.rating-src{font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:rgba(244,240,231,.75);margin-top:10px;}
 .proof-copy p{font-size:16.5px;color:rgba(244,240,231,.85);max-width:52ch;}
 .proof-note{font-size:13.5px;color:rgba(244,240,231,.55);margin-top:16px;}
 
@@ -220,9 +224,12 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
 @media(min-width:900px){.contact-grid{grid-template-columns:.85fr 1.15fr;}}
 .contact-info h2{font-size:clamp(26px,3.4vw,36px);}
 .contact-info p{color:var(--ink-soft);font-size:16px;margin-top:14px;max-width:40ch;}
-.contact-detail{margin-top:26px;display:flex;flex-direction:column;gap:10px;font-family:var(--mono);font-size:14px;}
-.contact-detail a{text-decoration:none;color:var(--ink);}
+.how-list{margin:22px 0 0;padding:0 0 0 22px;display:flex;flex-direction:column;gap:8px;font-size:14.5px;color:var(--ink-soft);}
+.how-list li{padding-left:4px;}
+.contact-detail{margin-top:22px;display:flex;flex-direction:column;gap:10px;font-family:var(--mono);font-size:14px;}
+.contact-detail a{text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:8px;}
 .contact-detail a:hover{color:var(--fairway-deep);}
+.unconfirmed-tag{font-size:10px;letter-spacing:.04em;text-transform:uppercase;background:var(--stone);color:var(--ink-soft);padding:2px 6px;border-radius:4px;font-family:var(--body);}
 .unverified-note{margin-top:18px;font-size:12.5px;color:var(--ink-soft);background:var(--stone);border:1px solid var(--edge);border-radius:6px;padding:12px 14px;}
 
 .form-card{background:var(--paper);border:1px solid var(--edge);border-radius:8px;padding:clamp(22px,4vw,34px);}
@@ -265,7 +272,10 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
       <a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
-      <a class="tel-link" href="tel:+441620843039">01620 843039</a>
+      <a class="tel-link" href="tel:+441620843039" aria-label="Call 01620 843039">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="tel-text">01620 843039</span>
+      </a>
       <a class="btn btn-primary" href="#contact">Check availability</a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" id="navToggle">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -289,7 +299,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">West Fenton Court · North Berwick, East Lothian</p>
-        <h1>Three cottages. One converted stable. Five minutes from Muirfield.</h1>
+        <h1>Three cottages. One converted stable. Walking distance of Muirfield.</h1>
         <p>Muirfield, Archerfield and Kilspindie have welcomed guests to West Fenton since 2003 — the same family running it the whole time. Guests already rate the stay 9.8 out of 10. This is what showing that could look like.</p>
         <div class="btn-row">
           <a class="btn btn-primary" href="#contact">Check availability</a>
@@ -371,7 +381,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
       </div>
       <div class="proof-copy">
         <p class="eyebrow eyebrow--light">A rating nobody can currently find</p>
-        <h2 style="font-size:clamp(24px,3.2vw,32px);margin-bottom:14px;">Real guests already rate the stay 9.8 out of 10</h2>
+        <h2 style="font-size:clamp(24px,3.2vw,32px);margin-bottom:14px;">Real guests are already saying so</h2>
         <p>That number is built up over real stays — but right now there's no West Fenton Court website showing it to anyone. A guest has to already be on a booking platform to find it at all.</p>
         <p class="proof-note">Rating sourced from Hotels.com. A live build would confirm and display Google's rating alongside it via the studio's usual Business Profile widget, once verified directly.</p>
       </div>
@@ -393,7 +403,7 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
         </div>
         <div class="pitch-card pitch-card--direct">
           <h3>Booking direct</h3>
-          <p>One enquiry form, one confirmed phone number, no platform commission. Guests check dates and get in touch in one place — and every enquiry lands with the family running it, not a booking platform.</p>
+          <p>One enquiry form, one confirmed phone number. A direct question — an early check-in, a query about the garden — reaches the family running the cottages, not a call centre. No platform taking a cut either.</p>
         </div>
       </div>
     </div>
@@ -430,12 +440,17 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-h
       <div class="contact-info">
         <p class="eyebrow">Get in touch</p>
         <h2>Check availability</h2>
-        <p>Tell us roughly when you're thinking of and which cottage suits, and we'll come back with dates and a price.</p>
+        <p>Tell us roughly when you're thinking of and which cottage suits. Rates vary by season and cottage — a quick enquiry gets you a real number.</p>
+        <ol class="how-list">
+          <li>Send an enquiry with your dates</li>
+          <li>Hear back with availability and a price</li>
+          <li>A small deposit secures the booking</li>
+        </ol>
         <div class="contact-detail">
           <a href="tel:+441620843039">01620 843039</a>
-          <a href="mailto:info@westfenton.co.uk">info@westfenton.co.uk</a>
+          <a href="mailto:info@westfenton.co.uk">info@westfenton.co.uk <span class="unconfirmed-tag">unconfirmed</span></a>
         </div>
-        <p class="unverified-note">Demo note: two different phone numbers turned up for this business across third-party listings (01620 842154 and 01620 843039 / 07907209878). This demo shows one of them — confirm the correct live number before using this for real.</p>
+        <p class="unverified-note">Demo note: contact details above are pulled from third-party listings, not the business directly. Two different phone numbers turned up (01620 842154 and 01620 843039 / 07907209878) and the email address couldn't be confirmed at all. Verify both before this is used for real.</p>
       </div>
       <form class="form-card" id="enquiryForm">
         <div class="field-row">
