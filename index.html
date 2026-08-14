@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self Catering Cottages Near Muirfield &amp; North Berwick | West Fenton Court</title>
+<meta name="description" content="Three self-catering cottages in a converted Victorian stable at West Fenton, five minutes from Muirfield. Family run since 2003, rated 9.8/10.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --stone:#E8E2D6;
+  --stone-2:#DDD5C4;
+  --paper:#F4F0E7;
+  --slate:#3A3F3C;
+  --ink:#22201D;
+  --ink-soft:#5B564C;
+  --fairway:#4B5D46;
+  --fairway-deep:#374530;
+  --straw:#C9A66B;
+  --heather:#9C8CA5;
+  --edge:rgba(34,32,29,.14);
+  --edge-soft:rgba(34,32,29,.08);
+
+  --display:'Fraunces','Iowan Old Style',Georgia,serif;
+  --body:'Inter',system-ui,-apple-system,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+
+  --wrap:1160px;
+  --gutter:clamp(20px,5vw,56px);
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;}
+button{font:inherit;}
+:focus-visible{outline:2.5px solid var(--fairway-deep);outline-offset:3px;border-radius:2px;}
+
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter);}
+
+/* ---------- demo flag ---------- */
+.demo-flag{background:var(--slate);color:var(--stone);font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-align:center;padding:10px 16px;line-height:1.5;}
+.demo-flag strong{color:var(--straw);}
+
+/* ---------- eyebrow ---------- */
+.eyebrow{
+  font-family:var(--mono);
+  font-size:11.5px;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--fairway-deep);
+  margin:0 0 18px;
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--fairway);}
+.eyebrow--light{color:var(--straw);}
+.eyebrow--light::before{background:var(--straw);}
+
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;line-height:1.1;margin:0;color:var(--ink);}
+
+/* ---------- signature: arch frame + arch-top cards ---------- */
+.arch-frame{
+  --arch-r:min(38vw,420px);
+  position:relative;
+  border-radius:var(--arch-r) var(--arch-r) 6px 6px;
+  overflow:hidden;
+  border:1px solid var(--edge);
+}
+.arch-top{
+  border-radius:50% 50% 4px 4px / 46% 46% 4px 4px;
+  overflow:hidden;
+}
+
+/* placeholder photography panel */
+.ph{
+  position:relative;
+  background:
+    radial-gradient(120% 90% at 20% 0%, rgba(255,255,255,.10), transparent 60%),
+    repeating-linear-gradient(135deg, rgba(34,32,29,.05) 0 2px, transparent 2px 26px),
+    linear-gradient(160deg, var(--stone-2), var(--fairway) 130%);
+  min-height:220px;
+}
+.ph::after{
+  content:"Placeholder — real photography";
+  position:absolute;
+  left:14px;bottom:12px;
+  font-family:var(--mono);
+  font-size:10.5px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--paper);
+  background:rgba(34,32,29,.55);
+  padding:5px 9px;
+  border-radius:3px;
+}
+.ph--slate{background:
+    radial-gradient(120% 90% at 80% 0%, rgba(255,255,255,.08), transparent 60%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,.04) 0 2px, transparent 2px 24px),
+    linear-gradient(160deg, var(--slate), var(--ink) 140%);
+}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(244,240,231,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px;}
+.wordmark{font-family:var(--display);font-weight:700;font-size:21px;letter-spacing:-.01em;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;line-height:1.12;}
+.wordmark span{font-family:var(--mono);font-weight:500;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin-top:3px;}
+.nav{display:none;gap:26px;list-style:none;margin:0;padding:0;}
+.nav a{font-size:14.5px;font-weight:500;text-decoration:none;color:var(--ink-soft);}
+.nav a:hover{color:var(--fairway-deep);}
+.header-actions{display:flex;align-items:center;gap:12px;}
+.tel-link{display:none;font-family:var(--mono);font-size:13.5px;font-weight:600;color:var(--ink);text-decoration:none;}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--edge);border-radius:8px;background:none;cursor:pointer;}
+.nav-toggle svg{width:18px;height:18px;}
+@media(min-width:860px){
+  .nav{display:flex;}
+  .tel-link{display:inline;}
+  .nav-toggle{display:none;}
+}
+.mobile-menu{display:none;flex-direction:column;gap:2px;padding:10px var(--gutter) 18px;border-bottom:1px solid var(--edge);background:var(--paper);}
+.mobile-menu.is-open{display:flex;}
+.mobile-menu a{padding:12px 4px;font-size:15.5px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--edge-soft);}
+.mobile-menu a:last-child{border-bottom:none;}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--body);font-weight:600;font-size:15px;padding:13px 24px;border-radius:8px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;}
+.btn-primary{background:var(--fairway-deep);color:var(--paper);}
+.btn-primary:hover{background:var(--fairway);}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--edge);}
+.btn-ghost:hover{border-color:var(--ink);}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+
+/* ---------- hero ---------- */
+.hero{padding:56px 0 64px;}
+.hero-grid{display:grid;gap:40px;align-items:center;}
+.hero-copy p{font-size:18px;color:var(--ink-soft);max-width:44ch;margin:20px 0 28px;}
+.hero h1{font-size:clamp(32px,5.2vw,52px);max-width:14ch;}
+.hero-rating{display:inline-flex;align-items:baseline;gap:8px;margin-top:26px;font-family:var(--mono);font-size:13px;color:var(--ink-soft);}
+.hero-rating b{font-family:var(--display);font-size:22px;color:var(--fairway-deep);}
+.hero-visual{position:relative;}
+.hero-visual .ph{min-height:340px;}
+.hero-visual .parallax-el{will-change:transform;}
+@media(min-width:900px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;}
+}
+
+/* ---------- section rhythm ---------- */
+.section{padding:72px 0;}
+.section--tight{padding:56px 0;}
+.section--dark{background:var(--slate);color:var(--stone);}
+.section--dark h2{color:var(--paper);}
+.section--dark .eyebrow{color:var(--straw);}
+.section--dark .eyebrow::before{background:var(--straw);}
+.section--panel{background:var(--stone);}
+.section-head{max-width:64ch;margin-bottom:40px;}
+.section-head h2{font-size:clamp(26px,3.6vw,38px);}
+.section-head p{font-size:16.5px;color:var(--ink-soft);margin-top:14px;}
+.section--dark .section-head p{color:rgba(244,240,231,.78);}
+
+/* intro */
+.intro-grid{display:grid;gap:34px;}
+@media(min-width:860px){.intro-grid{grid-template-columns:.9fr 1.1fr;align-items:center;}}
+.intro-copy p{color:var(--ink-soft);font-size:16.5px;max-width:52ch;}
+
+/* cottages */
+.cottage-grid{display:grid;gap:26px;}
+@media(min-width:700px){.cottage-grid{grid-template-columns:repeat(3,1fr);}}
+.cottage-card{background:var(--paper);border:1px solid var(--edge);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;}
+.cottage-card .ph{min-height:190px;}
+.cottage-body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.cottage-name{font-size:21px;}
+.cottage-spec{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--fairway-deep);}
+.cottage-body p{font-size:15px;color:var(--ink-soft);margin:0;flex:1;}
+.cottage-link{font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.03em;color:var(--ink);text-decoration:none;border-top:1px solid var(--edge-soft);padding-top:12px;margin-top:4px;}
+.cottage-link:hover{color:var(--fairway-deep);}
+
+/* proof */
+.proof-grid{display:grid;gap:40px;align-items:center;}
+@media(min-width:860px){.proof-grid{grid-template-columns:.8fr 1.2fr;}}
+.rating-block{display:flex;align-items:baseline;gap:14px;}
+.rating-num{font-family:var(--display);font-size:clamp(64px,10vw,92px);font-weight:600;line-height:1;color:var(--straw);}
+.rating-den{font-family:var(--mono);font-size:15px;color:rgba(244,240,231,.7);}
+.rating-src{font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:rgba(244,240,231,.55);margin-top:10px;}
+.proof-copy p{font-size:16.5px;color:rgba(244,240,231,.85);max-width:52ch;}
+.proof-note{font-size:13.5px;color:rgba(244,240,231,.55);margin-top:16px;}
+
+/* pitch */
+.pitch-grid{display:grid;gap:24px;}
+@media(min-width:760px){.pitch-grid{grid-template-columns:repeat(2,1fr);}}
+.pitch-card{background:var(--paper);border:1px solid var(--edge);border-radius:6px;padding:26px;}
+.pitch-card h3{font-size:18px;margin-bottom:10px;}
+.pitch-card p{font-size:15px;color:var(--ink-soft);margin:0;}
+.pitch-card--now{border-color:var(--edge);}
+.pitch-card--direct{border-color:var(--fairway);background:#EFE9DA;}
+
+/* area */
+.area-grid{display:grid;gap:34px;}
+@media(min-width:860px){.area-grid{grid-template-columns:1fr 1fr;align-items:center;}}
+.area-list{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;}
+.area-list li{font-size:15px;color:var(--ink-soft);padding-left:18px;position:relative;}
+.area-list li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--fairway);}
+
+/* contact */
+.contact-grid{display:grid;gap:40px;}
+@media(min-width:900px){.contact-grid{grid-template-columns:.85fr 1.15fr;}}
+.contact-info h2{font-size:clamp(26px,3.4vw,36px);}
+.contact-info p{color:var(--ink-soft);font-size:16px;margin-top:14px;max-width:40ch;}
+.contact-detail{margin-top:26px;display:flex;flex-direction:column;gap:10px;font-family:var(--mono);font-size:14px;}
+.contact-detail a{text-decoration:none;color:var(--ink);}
+.contact-detail a:hover{color:var(--fairway-deep);}
+.unverified-note{margin-top:18px;font-size:12.5px;color:var(--ink-soft);background:var(--stone);border:1px solid var(--edge);border-radius:6px;padding:12px 14px;}
+
+.form-card{background:var(--paper);border:1px solid var(--edge);border-radius:8px;padding:clamp(22px,4vw,34px);}
+.field{margin-bottom:18px;}
+.field label{display:block;font-size:13px;font-weight:600;margin-bottom:7px;color:var(--ink);}
+.field input,.field select,.field textarea{
+  width:100%;padding:12px 13px;border:1.5px solid var(--edge);border-radius:6px;
+  font-family:var(--body);font-size:15px;background:var(--paper);color:var(--ink);
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--fairway-deep);}
+.field-row{display:grid;gap:14px;}
+@media(min-width:560px){.field-row{grid-template-columns:1fr 1fr;}}
+.form-foot{font-size:12.5px;color:var(--ink-soft);margin-top:4px;}
+.form-status{font-size:13.5px;margin-top:14px;padding:11px 13px;border-radius:6px;background:var(--stone);display:none;}
+.form-status.is-visible{display:block;}
+
+/* footer */
+.site-footer{padding:44px 0 40px;border-top:1px solid var(--edge);}
+.footer-row{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;}
+.footer-row p{font-size:13px;color:var(--ink-soft);margin:0;}
+.footer-badge{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);}
+
+/* divider: courtyard arcade, used once as a bookend */
+.arcade{height:34px;overflow:hidden;line-height:0;}
+.arcade svg{width:100%;height:100%;display:block;}
+</style>
+</head>
+<body>
+
+<div class="demo-flag">Unpublished concept — <strong>not affiliated with or authorised by West Fenton Court.</strong> Contact details below are pulled from third-party listings, not confirmed directly — verify before this goes anywhere real.</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="wordmark">West Fenton Court<span>North Berwick · Est. 2003</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#cottages">Cottages</a>
+      <a href="#rating">The Rating</a>
+      <a href="#direct">Book Direct</a>
+      <a href="#area">The Area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="tel-link" href="tel:+441620843039">01620 843039</a>
+      <a class="btn btn-primary" href="#contact">Check availability</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" id="navToggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#cottages">Cottages</a>
+    <a href="#rating">The Rating</a>
+    <a href="#direct">Book Direct</a>
+    <a href="#area">The Area</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:+441620843039">Call 01620 843039</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">West Fenton Court · North Berwick, East Lothian</p>
+        <h1>Three cottages. One converted stable. Five minutes from Muirfield.</h1>
+        <p>Muirfield, Archerfield and Kilspindie have welcomed guests to West Fenton since 2003 — the same family running it the whole time. Guests already rate the stay 9.8 out of 10. This is what showing that could look like.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">Check availability</a>
+          <a class="btn btn-ghost" href="tel:+441620843039">Call 01620 843039</a>
+        </div>
+        <div class="hero-rating"><b>9.8</b><span>/10 on Hotels.com — real guests, currently invisible without a site to show it on</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="arch-frame">
+          <div class="ph parallax-el" id="heroPh" role="img" aria-label="Placeholder image — stone courtyard of a converted Victorian stable, to be replaced with real photography of West Fenton Court"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO / SIGNATURE -->
+  <section class="section section--panel" id="stable">
+    <div class="wrap intro-grid">
+      <div class="arch-top">
+        <div class="ph ph--slate" role="img" aria-label="Placeholder image — the arched courtyard entrance shared by all three cottages"></div>
+      </div>
+      <div class="intro-copy">
+        <p class="eyebrow">One building, three addresses</p>
+        <h2>One stable, three doors</h2>
+        <p>West Fenton Court is a single converted Victorian stable block at West Fenton, a few minutes outside North Berwick. Under one roof, three separate cottages open onto the same quiet courtyard — Muirfield, Archerfield and Kilspindie — each a different size, run by the same family since 2003.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COTTAGES -->
+  <section class="section" id="cottages">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The three cottages</p>
+        <h2>Pick your door</h2>
+        <p>Same courtyard, same setting near Muirfield — three different sizes depending on who's coming.</p>
+      </div>
+      <div class="cottage-grid">
+        <article class="cottage-card">
+          <div class="ph" role="img" aria-label="Placeholder image — Muirfield Cottage exterior"></div>
+          <div class="cottage-body">
+            <h3 class="cottage-name">Muirfield</h3>
+            <p class="cottage-spec">3 bedrooms · sleeps 6</p>
+            <p>The largest of the three — room for a family, or two couples sharing.</p>
+            <a class="cottage-link" href="#contact" data-cottage="Muirfield">Ask about Muirfield →</a>
+          </div>
+        </article>
+        <article class="cottage-card">
+          <div class="ph" role="img" aria-label="Placeholder image — Archerfield Cottage exterior"></div>
+          <div class="cottage-body">
+            <h3 class="cottage-name">Archerfield</h3>
+            <p class="cottage-spec">2 bedrooms · sleeps 4</p>
+            <p>A middle ground — enough space for a family of four without the largest footprint.</p>
+            <a class="cottage-link" href="#contact" data-cottage="Archerfield">Ask about Archerfield →</a>
+          </div>
+        </article>
+        <article class="cottage-card">
+          <div class="ph" role="img" aria-label="Placeholder image — Kilspindie Cottage exterior"></div>
+          <div class="cottage-body">
+            <h3 class="cottage-name">Kilspindie</h3>
+            <p class="cottage-spec">1 bedroom · sleeps 2</p>
+            <p>The smallest and quietest of the three — built for a couple's golf weekend.</p>
+            <a class="cottage-link" href="#contact" data-cottage="Kilspindie">Ask about Kilspindie →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section class="section section--dark" id="rating">
+    <div class="wrap proof-grid">
+      <div>
+        <div class="rating-block">
+          <span class="rating-num">9.8</span>
+          <span class="rating-den">/ 10</span>
+        </div>
+        <p class="rating-src">Guest rating · Hotels.com</p>
+      </div>
+      <div class="proof-copy">
+        <p class="eyebrow eyebrow--light">A rating nobody can currently find</p>
+        <h2 style="font-size:clamp(24px,3.2vw,32px);margin-bottom:14px;">Real guests already rate the stay 9.8 out of 10</h2>
+        <p>That number is built up over real stays — but right now there's no West Fenton Court website showing it to anyone. A guest has to already be on a booking platform to find it at all.</p>
+        <p class="proof-note">Rating sourced from Hotels.com. A live build would confirm and display Google's rating alongside it via the studio's usual Business Profile widget, once verified directly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECT BOOKING PITCH -->
+  <section class="section" id="direct">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Booking, today vs. direct</p>
+        <h2>Book direct, keep it simple</h2>
+        <p>Every stay currently comes through third-party booking sites — each one taking a cut, and each one listing slightly different contact details.</p>
+      </div>
+      <div class="pitch-grid">
+        <div class="pitch-card pitch-card--now">
+          <h3>Right now</h3>
+          <p>Guests find West Fenton Court through Hotels.com, Expedia and holiday-cottage directories — every one of them takes a commission on the booking, and between them the phone numbers and details don't quite agree.</p>
+        </div>
+        <div class="pitch-card pitch-card--direct">
+          <h3>Booking direct</h3>
+          <p>One enquiry form, one confirmed phone number, no platform commission. Guests check dates and get in touch in one place — and every enquiry lands with the family running it, not a booking platform.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREA -->
+  <section class="section section--panel" id="area">
+    <div class="wrap area-grid">
+      <div>
+        <p class="eyebrow">The setting</p>
+        <h2>On East Lothian's golf coast</h2>
+        <p style="color:var(--ink-soft);margin-top:14px;max-width:48ch;">West Fenton sits a short walk from Muirfield Golf Course, with North Berwick and Gullane both a few minutes' drive — links golf, beaches and quiet countryside in easy reach.</p>
+        <ul class="area-list">
+          <li>Muirfield Golf Course — walking distance</li>
+          <li>North Berwick — a few minutes' drive</li>
+          <li>Gullane — a few minutes' drive</li>
+        </ul>
+      </div>
+      <div class="arch-top">
+        <div class="ph" role="img" aria-label="Placeholder image — the East Lothian countryside and coastline near West Fenton"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="arcade" aria-hidden="true">
+    <svg viewBox="0 0 400 34" preserveAspectRatio="none">
+      <path d="M0,34 L0,20 A20,20 0 0 1 40,20 L40,34 M40,34 L40,20 A20,20 0 0 1 80,20 L80,34 M80,34 L80,20 A20,20 0 0 1 120,20 L120,34 M120,34 L120,20 A20,20 0 0 1 160,20 L160,34 M160,34 L160,20 A20,20 0 0 1 200,20 L200,34 M200,34 L200,20 A20,20 0 0 1 240,20 L240,34 M240,34 L240,20 A20,20 0 0 1 280,20 L280,34 M280,34 L280,20 A20,20 0 0 1 320,20 L320,34 M320,34 L320,20 A20,20 0 0 1 360,20 L360,34 M360,34 L360,20 A20,20 0 0 1 400,20 L400,34" fill="none" stroke="var(--fairway-deep)" stroke-width="1.5" opacity="0.35"/>
+    </svg>
+  </div>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-info">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Check availability</h2>
+        <p>Tell us roughly when you're thinking of and which cottage suits, and we'll come back with dates and a price.</p>
+        <div class="contact-detail">
+          <a href="tel:+441620843039">01620 843039</a>
+          <a href="mailto:info@westfenton.co.uk">info@westfenton.co.uk</a>
+        </div>
+        <p class="unverified-note">Demo note: two different phone numbers turned up for this business across third-party listings (01620 842154 and 01620 843039 / 07907209878). This demo shows one of them — confirm the correct live number before using this for real.</p>
+      </div>
+      <form class="form-card" id="enquiryForm">
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="cottage">Which cottage?</label>
+            <select id="cottage" name="cottage">
+              <option value="">Not sure yet</option>
+              <option value="Muirfield">Muirfield — sleeps 6</option>
+              <option value="Archerfield">Archerfield — sleeps 4</option>
+              <option value="Kilspindie">Kilspindie — sleeps 2</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="dates">Dates</label>
+            <input id="dates" name="dates" type="text" placeholder="e.g. a long weekend in September">
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="How many of you, and anything else worth knowing."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send enquiry</button>
+        <p class="form-foot">Demo only — nothing is sent from this page.</p>
+        <p class="form-status" id="formStatus" role="status">Demo only — no message was sent. On a live site this would land straight in West Fenton Court's inbox.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Concept design — unpublished demonstration, not a live website.</p>
+    <span class="footer-badge">Built by Longshore Studio</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mobileMenu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.querySelectorAll('.mobile-menu a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var cottageSelect = document.getElementById('cottage');
+  document.querySelectorAll('[data-cottage]').forEach(function(link){
+    link.addEventListener('click', function(){
+      cottageSelect.value = link.getAttribute('data-cottage');
+    });
+  });
+
+  var form = document.getElementById('enquiryForm');
+  var status = document.getElementById('formStatus');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    status.classList.add('is-visible');
+  });
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduceMotion){
+    var heroPh = document.getElementById('heroPh');
+    var ticking = false;
+    window.addEventListener('scroll', function(){
+      if(!ticking){
+        window.requestAnimationFrame(function(){
+          var y = window.scrollY;
+          if(heroPh) heroPh.style.transform = 'translateY(' + Math.min(y * 0.12, 40) + 'px)';
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }, {passive:true});
+  }
+})();
+</script>
+
+</body>
+</html>
